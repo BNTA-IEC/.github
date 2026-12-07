@@ -1,6 +1,6 @@
 # BNTA Interdisciplinary Education Center
 
-北京市新英才学校 · 交叉学科教育中心
+北京市新英才学校 · 交叉学科中心
 
 This repository maintains the public introduction and resource directory for the BNTA IEC GitHub organization.
 

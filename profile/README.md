@@ -21,7 +21,7 @@ The **BNTA Interdisciplinary Education Center (IEC)** helps students connect and
 
 Our approach complements subject teaching. Students draw on disciplinary knowledge because the question requires it, and explain how that knowledge informs their decisions. Across grades, a shared question can lead to different investigations and contributions: younger learners observe and explore, while older learners investigate systems, evaluate evidence and refine solutions.
 
-**北京市新英才学校交叉学科教育中心（IEC）**支持学生连接并运用不同学科的知识，探究有意义的问题，回应影响人们真实生活的需求。我们与学校各学段教师合作，设计探究活动，构建与测试想法，并使学生的推理、证据和学习进展清晰可见。
+<strong>北京市新英才学校交叉学科教育中心（IEC）</strong>支持学生连接并运用不同学科的知识，探究有意义的问题，回应影响人们真实生活的需求。我们与学校各学段教师合作，设计探究活动，构建与测试想法，并使学生的推理、证据和学习进展清晰可见。
 
 中心的工作与学科教学相互补充。学生根据问题的需要运用学科知识，并解释这些知识如何帮助自己做出决定。同一个问题可以引出不同年级的探究与贡献：低龄学生侧重观察与探索，高年级学生逐步深入系统研究、证据评估与方案改进。
 

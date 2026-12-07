@@ -3,12 +3,6 @@
 # BNTA Interdisciplinary Education Center
 ### 北京市新英才学校 · 交叉学科教育中心
 
-**One question, many ages.**  
-**同一个问题，不同的年龄。**
-
-Connecting knowledge, people and tools through meaningful inquiry.  
-通过有意义的探究，连接知识、人与工具。
-
 [Explore our repositories / 浏览项目仓库](https://github.com/orgs/BNTA-IEC/repositories) · [Tools / 工具](#tools--工具) · [Use and attribution / 使用与署名](#use-and-attribution--使用与署名)
 
 </div>

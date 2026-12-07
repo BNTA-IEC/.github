@@ -33,19 +33,9 @@ This collection will contain tools and resources developed to support the missio
 
 ## Tools / 工具
 
-Start with these publicly available projects. They are currently hosted in the developer's `zhinii` account and linked here as part of the IEC collection.
+Tools and resources will be listed here as they are published.
 
-可从以下公开项目开始使用。这些项目目前托管于开发者的 `zhinii` 账号，本页将其汇集为 IEC 资源入口。
-
-| Tool / 工具 | Purpose / 用途 | Access / 入口 |
-|---|---|---|
-| **Robot Lab / 机械臂学习平台** | Explore robotic-arm parts, control and programming through interactive simulation. / 通过交互模拟探索机械臂结构、控制与编程。 | [Open / 使用](https://zhinii.github.io/bnta-robotics/) · [Source / 源码](https://github.com/zhinii/bnta-robotics) |
-| **Home Helper Lab / 家庭助手实验室** | Design, test and program a robot arm to carry out everyday tasks. / 为日常任务设计、测试并编程控制机械臂。 | [Open / 使用](https://zhinii.github.io/bnta-home-helper-lab/) · [Source / 源码](https://github.com/zhinii/bnta-home-helper-lab) |
-| **Shadow Puppet Studio / 皮影设计工作室** | Connect storytelling, character design and articulated movement. / 将故事创作、角色设计与关节运动相结合。 | [Open / 使用](https://zhinii.github.io/bnta-shadow-puppet-studio/) · [Source / 源码](https://github.com/zhinii/bnta-shadow-puppet-studio) |
-
-Additional tools and teaching resources will be added as they are prepared for sharing. Check each project's README for its instructions, current status and requirements.
-
-更多工具与教学资源将在整理完成后陆续发布。使用前请阅读各项目的 README，了解操作说明、当前状态与使用要求。
+工具与资源将在正式发布后陆续列于此处。
 
 ## Use and attribution / 使用与署名
 

@@ -25,25 +25,11 @@ Our approach complements subject teaching. Students draw on disciplinary knowled
 
 中心的工作与学科教学相互补充。学生根据问题的需要运用学科知识，并解释这些知识如何帮助自己做出决定。同一个问题可以引出不同年级的探究与贡献：低龄学生侧重观察与探索，高年级学生逐步深入系统研究、证据评估与方案改进。
 
-## Why this collection exists / 为什么建立这个资源库
+## The collection / 资源库
 
-This GitHub organization brings together **tools and resources developed to support the IEC's mission**. It is a growing home for practical work that other educators, students and collaborators can use in their own settings.
+This collection will contain tools and resources developed to support the mission of the BNTA Interdisciplinary Education Center.
 
-The collection will include:
-
-- **Interactive learning tools** — simulations and design environments for exploring ideas and testing choices.
-- **Teaching and project resources** — lesson materials, investigation guides and adaptable project structures.
-- **Documentation and assessment tools** — ways to record evidence, individual contributions, feedback and revision.
-- **Research and development** — prototypes, source code and documentation that show how an idea was developed and improved.
-
-本 GitHub 组织汇集**为支持中心使命而开发的工具与资源**，逐步形成一个可供其他教育工作者、学生与合作伙伴使用的共享资源库。
-
-资源将包括：
-
-- **交互式学习工具**：用于探索想法、测试选择的模拟与设计环境。
-- **教学与项目资源**：课程材料、探究指南及可调整的项目结构。
-- **记录与评价工具**：用于记录证据、个人贡献、反馈与修订的方法和工具。
-- **研究与开发成果**：原型、源代码及说明文档，呈现想法的发展与改进过程。
+本资源库将收录为支持北京市新英才学校交叉学科教育中心使命而开发的工具与资源。
 
 ## Tools / 工具
 

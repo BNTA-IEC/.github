@@ -1,7 +1,7 @@
 <div align="center">
 
 # BNTA Interdisciplinary Education Center
-### 北京市新英才学校 · 交叉学科教育中心
+### 北京市新英才学校 · 交叉学科中心
 
 [Explore our repositories / 浏览项目仓库](https://github.com/orgs/BNTA-IEC/repositories) · [Tools / 工具](#tools--工具) · [Use and attribution / 使用与署名](#use-and-attribution--使用与署名)
 
@@ -15,7 +15,7 @@ The **BNTA Interdisciplinary Education Center (IEC)** helps students connect and
 
 Our approach complements subject teaching. Students draw on disciplinary knowledge because the question requires it, and explain how that knowledge informs their decisions. Across grades, a shared question can lead to different investigations and contributions: younger learners observe and explore, while older learners investigate systems, evaluate evidence and refine solutions.
 
-<strong>北京市新英才学校交叉学科教育中心（IEC）</strong>支持学生连接并运用不同学科的知识，探究有意义的问题，回应影响人们真实生活的需求。我们与学校各学段教师合作，设计探究活动，构建与测试想法，并使学生的推理、证据和学习进展清晰可见。
+<strong>北京市新英才学校交叉学科中心（IEC）</strong>支持学生连接并运用不同学科的知识，探究有意义的问题，回应影响人们真实生活的需求。我们与学校各学段教师合作，设计探究活动，构建与测试想法，并使学生的推理、证据和学习进展清晰可见。
 
 中心的工作与学科教学相互补充。学生根据问题的需要运用学科知识，并解释这些知识如何帮助自己做出决定。同一个问题可以引出不同年级的探究与贡献：低龄学生侧重观察与探索，高年级学生逐步深入系统研究、证据评估与方案改进。
 
@@ -23,7 +23,7 @@ Our approach complements subject teaching. Students draw on disciplinary knowled
 
 This collection will contain tools and resources developed to support the mission of the BNTA Interdisciplinary Education Center.
 
-本资源库将收录为支持北京市新英才学校交叉学科教育中心使命而开发的工具与资源。
+本资源库将收录为支持北京市新英才学校交叉学科中心使命而开发的工具与资源。
 
 ## Tools / 工具
 
@@ -54,14 +54,14 @@ Each project's own license governs its use, modification and redistribution. Thi
 
 使用或分享资源时，请：
 
-1. 注明 **北京市新英才学校交叉学科教育中心（BNTA IEC）**，并保留项目中列明的创作者与贡献者署名。
+1. 注明 **北京市新英才学校交叉学科中心（BNTA IEC）**，并保留项目中列明的创作者与贡献者署名。
 2. 注明资源名称，并提供原始仓库或项目页面的链接。
 3. 保留资源附带的版权、许可与署名声明。
 4. 如进行了改编，请说明修改内容，并致谢原作。
 
 建议署名格式：
 
-> “《[资源名称]》，为支持北京市新英才学校交叉学科教育中心（BNTA IEC）的工作而开发。创作者：[按项目署名填写]。来源：[原始项目链接]。”
+> “《[资源名称]》，为支持北京市新英才学校交叉学科中心（BNTA IEC）的工作而开发。创作者：[按项目署名填写]。来源：[原始项目链接]。”
 
 改编时可补充：“由[姓名或团队]改编；修改内容：[简要说明]。”
 

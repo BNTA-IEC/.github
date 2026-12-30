@@ -30,7 +30,7 @@ Explore the center’s browser tools for robotics and digital fabrication.
 | Open a tool · 使用工具 | What you can do · 学习任务 | Source · 源码 |
 | --- | --- | --- |
 | [Robotics Lab](https://bnta-iec.github.io/robotics-lab/) · [机器人实验室](https://bnta-iec.github.io/robotics-lab/?lang=zh) | Control and program an arm in Robot Arm Lab, give desk commands in Six Axis Agent, or design a mobile robot in Home Helper Lab.<br>在机械臂实验室练习控制与编程，用六轴机械臂助手整理书桌，或在家庭机器人助手中设计移动机器人。 | [robotics-lab](https://github.com/BNTA-IEC/robotics-lab) |
-| [LineLab · 二维绘图](https://bnta-iec.github.io/linelab/) | Draw and measure shapes, then export paths for digital fabrication.<br>绘制和测量图形，导出用于数字制造的路径。 | [linelab](https://github.com/BNTA-IEC/linelab) |
+| [CAD Lab · 计算机辅助设计](https://bnta-iec.github.io/cad-lab/) | Draw and measure 2D shapes, then export vector paths for digital fabrication.<br>绘制和测量二维图形，导出用于数字制造的矢量路径。 | [cad-lab](https://github.com/BNTA-IEC/cad-lab) |
 
 ## Use and attribution / 使用与署名
 

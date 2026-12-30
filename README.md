@@ -1,4 +1,4 @@
-# BNTA Interdisciplinary Education Center
+# <img src="profile/bnta-tree.png" width="44" alt="BNTA"> BNTA Interdisciplinary Education Center
 
 北京市新英才学校 · 交叉学科中心
 

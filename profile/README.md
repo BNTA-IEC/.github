@@ -1,6 +1,6 @@
-<div align="center">
+<div align="left">
 
-# BNTA Interdisciplinary Education Center
+# <img src="./bnta-tree.png" width="48" alt="BNTA"> BNTA Interdisciplinary Education Center
 ### 北京市新英才学校 · 交叉学科中心
 
 [Explore our repositories / 浏览项目仓库](https://github.com/orgs/BNTA-IEC/repositories) · [Tools / 工具](#tools--工具) · [Use and attribution / 使用与署名](#use-and-attribution--使用与署名)
@@ -21,15 +21,16 @@ Our approach complements subject teaching. Students draw on disciplinary knowled
 
 ## The collection / 资源库
 
-This collection will contain tools and resources developed to support the mission of the BNTA Interdisciplinary Education Center.
+Explore the center’s browser tools for robotics and digital fabrication.
 
-本资源库将收录为支持北京市新英才学校交叉学科中心使命而开发的工具与资源。
+在浏览器中体验交叉学科中心的机器人与数字制造学习工具。
 
 ## Tools / 工具
 
-Tools and resources will be listed here as they are published.
-
-工具与资源将在正式发布后陆续列于此处。
+| Open a tool · 使用工具 | What you can do · 学习任务 | Source · 源码 |
+| --- | --- | --- |
+| [Robotics Lab](https://bnta-iec.github.io/robotics-lab/) · [机器人实验室](https://bnta-iec.github.io/robotics-lab/?lang=zh) | Control and program an arm in Robot Arm Lab, give desk commands in Six Axis Agent, or design a mobile robot in Home Helper Lab.<br>在机械臂实验室练习控制与编程，用六轴机械臂助手整理书桌，或在家庭机器人助手中设计移动机器人。 | [robotics-lab](https://github.com/BNTA-IEC/robotics-lab) |
+| [LineLab · 二维绘图](https://bnta-iec.github.io/linelab/) | Draw and measure shapes, then export paths for digital fabrication.<br>绘制和测量图形，导出用于数字制造的路径。 | [linelab](https://github.com/BNTA-IEC/linelab) |
 
 ## Use and attribution / 使用与署名
 
